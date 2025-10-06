@@ -1,0 +1,8 @@
+Contains: maxIterations, randomMin, randomMax, errorThreshold, lambda, weightUpdateFrequency
+
+100000
+0.1
+1.5
+0.001
+0.3
+1000

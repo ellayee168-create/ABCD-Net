@@ -1,0 +1,9 @@
+Contains: runMode, loadWeights, Nm, Nk, Nj, Ni, numTrainingSets
+
+false
+false
+2
+1
+1
+3
+4

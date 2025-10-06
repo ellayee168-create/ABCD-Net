@@ -1,0 +1,6 @@
+runParams.txt
+trainParams.txt
+truthTable.txt
+weightInput.txt
+weightOutput.txt
+outputFile.txt
